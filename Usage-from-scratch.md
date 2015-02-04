@@ -38,6 +38,8 @@ public class CalculatorHandlerSettings : IHandlerCustomSettings
 ```
 
 #### <a name="create-handler"></a>2. Create a handler
+The handler contains the server code. It's main features are to generate jobs and process the results.
+
 #### <a name="create-handler-initializer"></a>3. Create a handler initializer
 #### <a name="create-job-script"></a>4. Create a job script
 #### <a name="upload-package"></a>5. Upload package
