@@ -66,7 +66,7 @@ public class CalculatorHandler : HandlerBase<CalculatorHandlerSettings, Calculat
 }
 ```
 
-#### <a name="create-job-script"></a>4. Create a job script
+#### <a name="create-job-script"></a>3. Create a job script
 The job script is one csharp file which has three main components. All those three components combined in one file form a complete job script file.
 ###### Handler initializer
 A handler for a job has some default settings (like name, handler to use, scheduler, ...) and,
