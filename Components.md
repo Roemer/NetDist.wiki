@@ -1,8 +1,3 @@
-# Introduction
-NetDist is a ready-to-use distribution system for .net.
-The main idea behind it is, that there are job-generators which generate jobs (for example from a database) and those jobs are processed by clients which then send the result back to the server who then processes the result.
-The handlers and the jobs can be added / modified on runtime without restarting the application.
-
 ### Components
 Here is a description of all the components needed to use NetDist.
 
