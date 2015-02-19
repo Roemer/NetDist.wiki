@@ -1,5 +1,5 @@
-[[Home]]
-Introduction
+Information
+* [[Home]]
 * [[Introduction]]
 
 Quick Guide
