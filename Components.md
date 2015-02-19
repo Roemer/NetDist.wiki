@@ -14,7 +14,7 @@ The handler is the "server logic" or better the job-generator and result-process
 A handler has some basic settings (provided by NetDist) for scheduling, a name, distribution and so on. Those settings are in the handler settings. Also a handler might have some specific settings. These specific settings can be implemented in the custom handler settings.
 
 ###### JobScript file
-The jobscript file is the file which has all information that is needed to load and instantiate a handler on the server and to distribute and execute the jobs on the client.
+The jobscript file is the file which has all information that is needed to load and instantiate a handler on the server and to distribute and execute the jobs on the client. In general, it's just a simple C# file which is compiled by the server and distributed to the clients.
 It consists of the following:
 * HandlerInitializer
 * JobScript
