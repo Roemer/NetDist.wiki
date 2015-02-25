@@ -1,0 +1,3 @@
+The easiest way to contribute is by forking this repository, add your modifications there and then send a pull request with your changes back.
+
+There's quite some documentation out there about keeping a fork in sync with the base like [Syncing a fork](https://help.github.com/articles/syncing-a-fork/) or [Updating a Forked GitHub Repository](http://www.justinsaraceno.com/2013/09/updating-a-forked-github-repository/).
